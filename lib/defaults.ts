@@ -4,7 +4,7 @@ export const defaultSettings = {
   businessName: "E&J Kitchen and Bathroom Remodeling, LLC",
   contactPerson: "Jim Vaccola",
   phone: "570-656-2154",
-  email: "jimvaccola@aol.com",
+  email: "e_jkitchenandbath@aol.com",
   logoImage: "/images/logo.png",
   topBarText: "Free Estimates",
   businessHours: "",
