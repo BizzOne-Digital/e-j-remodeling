@@ -25,7 +25,7 @@ export function Gallery({ items, filters = true, compact = false }: { items: Gal
         {cats.map((c) => <button key={c} type="button" aria-pressed={c === cat} onClick={() => setCat(c)} className={cn("min-h-11 rounded-full border px-5 font-btn font-semibold transition", c === cat ? "grad border-transparent text-white" : "border-silver bg-white hover:border-primary hover:text-royal")}>{c}</button>)}
       </div> : null}
       <LazyMotion features={features} strict><MotionConfig reducedMotion="user">
-        <ul className={compact ? "grid grid-cols-2 gap-3 sm:grid-cols-3" : "grid gap-4 sm:grid-cols-2 lg:grid-flow-dense lg:auto-rows-[236px] lg:grid-cols-4"}>
+        <ul className={compact ? cn("grid grid-cols-2 gap-3", items.length % 4 === 0 ? "lg:grid-cols-4" : "sm:grid-cols-3") : "grid gap-4 sm:grid-cols-2 lg:grid-flow-dense lg:auto-rows-[236px] lg:grid-cols-4"}>
           <AnimatePresence mode="popLayout" initial={false}>
             {shown.map((g, i) => {
               const big = !compact && cat === "All" && i % 7 === 0, wide = big || (cat === "All" && (i % 7 === 3 || i % 7 === 6));

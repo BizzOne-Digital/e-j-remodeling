@@ -43,7 +43,7 @@ export default async function ServicesPage() {
               </div>
             </div>
           </div>
-          {work.length ? <div className="wrap mt-12"><h3 className="mb-5 text-xl font-bold">Recent E&amp;J {s.slug === "cabinets" ? "kitchen" : s.title.toLowerCase()} projects</h3><Gallery items={work} filters={false} compact /></div> : null}
+          {work.length ? <div className="wrap mt-12"><h3 className="mb-5 text-xl font-bold">Recent E&amp;J {({ cabinets: "kitchen", floors: "flooring" } as Record<string, string>)[s.slug] ?? s.title.toLowerCase()} projects</h3><Gallery items={work} filters={false} compact /></div> : null}
           </section>
         );
       })}

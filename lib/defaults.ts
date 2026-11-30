@@ -159,6 +159,10 @@ export const projectGallery: GalleryItem[] = ([
   ["Gray shaker kitchen with granite counters", "Kitchens", "kitchen-03", ""],
   ["Gray cabinet kitchen with stainless appliances", "Kitchens", "kitchen-01", ""],
   ["Kitchen cabinetry opening to the dining area", "Kitchens", "kitchen-02", ""],
+  ["Natural hardwood floors in an open hallway", "Flooring", "floor-01", ""],
+  ["Gray plank flooring in a finished basement", "Flooring", "floor-02", ""],
+  ["Refinished hardwood through connected rooms", "Flooring", "floor-03", ""],
+  ["Gray plank flooring in a family room", "Flooring", "floor-04", ""],
   ["Subway tile bathroom walkthrough", "Bathrooms", "bathroom-video-poster", "/videos/bathroom-01.mp4"],
 ] as const).map(([title, category, f, video], i) => ({ title, description: "", category, kind: "project", image: `/images/projects/${f}.webp`, beforeImage: "", afterImage: "", video, order: i - 100, published: true }));
 
